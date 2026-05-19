@@ -1,0 +1,6 @@
+@BookStoresWebAPI_HostAddress = http://localhost:5285
+
+GET {{BookStoresWebAPI_HostAddress}}/user/GetUsers
+Accept: application/json
+
+###
